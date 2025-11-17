@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Doações - Instituto Protetor de Animais</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Lora:wght@500;700&family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"/>
+</head>
+<body>
+    <div class="overlay"></div>
+
+    <header class="main-header">
+        <div class="container">
+            <a href="index.html" class="logo">
+                <!-- CORRIGIDO: Caminho relativo -->
+                <img src="imagens/logo.svg" alt="Logo Protetor de Animais">
+            </a>
+            <nav class="main-nav">
+                <ul>
+                    <li><a href="index.html#quem-somos">INSTITUTO</a></li>
+                    <li><a href="projetos.html">PROJETOS</a></li>
+                    <li><a href="parceiros.html">PARCEIROS</a></li>
+                    <li><a href="contatos.html">CONTATOS</a></li>
+                    <li><a href="doacoes.html" class="cta-button"><i class="fa-solid fa-gift"></i> DOAR</a></li>
+                </ul>
+            </nav>
+            <div class="search-container">
+                <input type="text" class="search-input" placeholder="O que você procura?">
+                <button class="search-btn">
+                    <i class="fa-solid fa-magnifying-glass"></i>
+                </button>
+            </div>
+            <button class="menu-toggle" aria-label="Abrir Menu">
+                <i class="fa-solid fa-bars"></i>
+            </button>
+        </div>
+    </header>
+
+    <!-- Banner de Imagens dos Animais -->
+    <div class="donation-banner">
+        <!-- CORRIGIDO: Caminho relativo -->
+        <img src="imagens/Blog-Big-Five-1170x845-1.png" alt="Animais">
+        <div class="support-message">
+            <div class="support-content">
+                <h3><span>Seu apoio é muito importante pra gente </span></h3>
+            </div>
+        </div>
+    </div>
+
+    <main class="donation-page-content">
+        <!-- Seção dos Planos de Doação -->
+        <section class="donation-plans-section">
+            <div class="container">
+                <div class="plans-grid">
+                    <!-- Plano Cuidar -->
+                    <div class="plan-card plan-cuidar">
+                        <h3>PLANO CUIDAR</h3>
+                        <p>Contribui para a alimentação e cuidados veterinários básicos de um animal doméstico resgatado por mês.</p>
+                        <div class="plan-price">
+                            <span class="currency">R$</span>
+                            <span class="amount">20,00</span>
+                            <span class="period">/mês</span>
+                        </div>
+                        <div class="payment-methods">
+                            <i class="fa-solid fa-credit-card" title="Cartão de Crédito/Débito"></i>
+                            <i class="fa-brands fa-pix" title="Pix"></i>
+                            <i class="fa-solid fa-barcode" title="Boleto"></i>
+                        </div>
+                        <button class="plan-btn">QUERO ESSE!</button>
+                    </div>
+
+                    <!-- Plano Proteger -->
+                    <div class="plan-card plan-proteger">
+                        <h3>PLANO PROTEGER</h3>
+                        <p>Ajuda na manutenção e proteção de três animais silvestres em reabilitação por mês, garantindo abrigo e cuidados veterinários.</p>
+                        <div class="plan-price">
+                            <span class="currency">R$</span>
+                            <span class="amount">60,00</span>
+                            <span class="period">/mês</span>
+                        </div>
+                        <div class="payment-methods">
+                            <i class="fa-solid fa-credit-card" title="Cartão de Crédito/Débito"></i>
+                            <i class="fa-brands fa-pix" title="Pix"></i>
+                            <i class="fa-solid fa-barcode" title="Boleto"></i>
+                        </div>
+                        <button class="plan-btn">QUERO ESSE!</button>
+                    </div>
+
+                    <!-- Plano Salvar -->
+                    <div class="plan-card plan-salvar">
+                        <h3>PLANO SALVAR</h3>
+                        <p>Contribui para o bem-estar e preservação de cinco animais (domésticos e silvestres) em programas de resgate, tratamento e reintrodução na natureza.</p>
+                        <div class="plan-price">
+                            <span class="currency">R$</span>
+                            <span class="amount">100,00</span>
+                            <span class="period">/mês</span>
+                        </div>
+                        <div class="payment-methods">
+                            <i class="fa-solid fa-credit-card" title="Cartão de Crédito/Débito"></i>
+                            <i class="fa-brands fa-pix" title="Pix"></i>
+                            <i class="fa-solid fa-barcode" title="Boleto"></i>
+                        </div>
+                        <button class="plan-btn">QUERO ESSE!</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Seção Doação Única Alternativa -->
+        <section class="single-donation-section">
+            <div class="container">
+                <div class="single-donation-content">
+                    <h2><i class="fa-solid fa-hand-holding-heart"></i> QUER FAZER UMA DOAÇÃO ÚNICA?</h2>
+                    <button class="single-donation-btn" id="open-donation-modal">QUERO ESSE!</button>
+                    <div class="payment-methods">
+                        <i class="fa-solid fa-credit-card" title="Cartão de Crédito/Débito"></i>
+                        <i class="fa-brands fa-pix" title="Pix"></i>
+                        <i class="fa-solid fa-barcode" title="Boleto"></i>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Modal de Doação Única -->
+    <div class="donation-modal-overlay" id="donation-modal" style="display: none;">
+        <div class="donation-modal">
+            <button class="modal-close" id="close-donation-modal">
+                <i class="fa-solid fa-xmark"></i>
+            </button>
+            
+            <div class="donation-form-card">
+                <div class="form-logo">
+                    <!-- CORRIGIDO: Caminho relativo -->
+                    <img src="imagens/20250905_1245_Logo_Proteção_Animal.png" alt="Logo Protetor de Animais">
+                </div>
+                <h2>DOAÇÃO ÚNICA</h2>
+                
+                <form class="donation-form">
+                    <input type="text" placeholder="Nome Completo" required>
+                    <input type="email" placeholder="Email" required>
+                    <input type="text" placeholder="Valor" required>
+                    <button type="submit" class="btn-apoiar">APOIAR</button>
+                </form>
+                
+                <p class="form-footer-text">Obrigado por toda ajuda!</p>
+            </div>
+        </div>
+    </div>
+
+    <div class="decorative-bar"></div>
+    <script src="script.js"></script>
+</body>
+</html>
